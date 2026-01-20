@@ -1,0 +1,24 @@
+android_app_import {
+    name: "Etalase",
+    product_specific: true,
+    privileged: true,
+
+    apk: "prebuilt/Etalase.apk",
+    presigned: true,
+    preprocessed: true,
+
+    optional_uses_libs: ["androidx.window.extensions", "androidx.window.sidecar"],
+
+    required: [
+        "privapp-permissions_com.nenggalakreatif.etalase.app.xml",
+    ],
+}
+
+prebuilt_etc {
+    name: "privapp-permissions_com.nenggalakreatif.etalase.app.xml",
+    product_specific: true,
+
+    src:  "permissions/com.nenggalakreatif.etalase.app.xml",
+    sub_dir: "permissions",
+    filename_from_src: true,
+}
